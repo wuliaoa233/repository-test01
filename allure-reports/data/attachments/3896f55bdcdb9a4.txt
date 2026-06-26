@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:21 准备发起post请求，url:http://101.200.132.203:8080/winning-records/show
+[32mINFO    [0m utils.logger_util:request_util.py:22 接口信息：{'json': {'activityId': 'a'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJpZGVudGl0eSI6IkFETUlOIiwiaWQiOjQ3LCJpYXQiOjE3ODIzNTIwNDEsImV4cCI6MTc4MjM1NTY0MX0.WUrdEdKgRWXvKCPI52WlUqgCm8MpC7JcWBrxI4PkFqQ'}}
+[32mINFO    [0m utils.logger_util:request_util.py:26 接口响应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口响应内容：{"code":500,"data":null,"msg":"JSON parse error: Cannot deserialize value of type `java.lang.Long` from String \"a\": not a valid `java.lang.Long` value"}

@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:10 准备发起get请求，url:http://101.200.132.203:8080/winning-records/show
+[32mINFO    [0m utils.logger_util:request_util.py:11 接口信息：{'params': {'activityId': '24'}}
+[32mINFO    [0m utils.logger_util:request_util.py:15 接口响应状态码：401
+[32mINFO    [0m utils.logger_util:request_util.py:16 接口响应内容：

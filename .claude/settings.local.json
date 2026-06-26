@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest cases/test_login.py --tb=short -x)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_login.py --tb=short -x)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/ --tb=line)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/ --tb=short)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_login.py::TestLogin::test_login_fail -k \"login4\" --tb=long)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_activitydetail.py::TestDetail::test_detail_noLogin --tb=long)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_createprize.py --tb=long)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_winningrecordsdetail.py --tb=long)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_login.py --tb=short)",
+      "Bash(.venv/Scripts/python.exe -m pytest cases/test_winningrecordsdetail.py --tb=short)"
+    ]
+  }
+}

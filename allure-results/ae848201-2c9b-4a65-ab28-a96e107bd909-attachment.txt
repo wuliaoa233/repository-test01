@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:21 准备发起post请求，url:http://101.200.132.203:8080/prize/create
+[32mINFO    [0m utils.logger_util:request_util.py:22 接口信息：{'files': {'param': (None, '{"prizeName": "API-test-automation", "description": "", "price": 12}', 'text/plain'), 'prizePic': ('屏幕截图 2026-06-16 202525.png', <_io.BufferedReader name='C:\\Users\\lx\\Pictures\\Screenshots\\屏幕截图 2026-06-16 202525.png'>, 'image/png')}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJpZGVudGl0eSI6IkFETUlOIiwiaWQiOjQ3LCJpYXQiOjE3ODIzNTIwNDEsImV4cCI6MTc4MjM1NTY0MX0.WUrdEdKgRWXvKCPI52WlUqgCm8MpC7JcWBrxI4PkFqQ'}}
+[32mINFO    [0m utils.logger_util:request_util.py:26 接口响应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口响应内容：{"code":200,"data":83,"msg":""}

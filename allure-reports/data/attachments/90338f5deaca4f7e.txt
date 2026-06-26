@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:21 准备发起post请求，url:http://101.200.132.203:8080/password/login
+[32mINFO    [0m utils.logger_util:request_util.py:22 接口信息：{'json': {'loginName': '18888888888', 'password': '123456', 'mandatoryIdentity': 'ADMIN'}}
+[32mINFO    [0m utils.logger_util:request_util.py:26 接口响应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口响应内容：{"code":200,"data":{"identity":"ADMIN","token":"eyJhbGciOiJIUzI1NiJ9.eyJpZGVudGl0eSI6IkFETUlOIiwiaWQiOjQ0LCJpYXQiOjE3ODIzNTIwNDAsImV4cCI6MTc4MjM1NTY0MH0.My1AIgpyV7Q-bqQvY4PgnF8jQmW_k4nn-qXzuweowXQ"},"msg":""}
